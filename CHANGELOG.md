@@ -1,5 +1,9 @@
 # Release Notes for Craft Commerce
 
+## 5.7.10.1 - 2026-12-10
+
+- Backported catalog pricing queue fixes for concurrent product saves and price generation. ([#4418](https://github.com/craftcms/commerce/pull/4418))
+
 ## 5.7.10 - 2026-12-10
 
 - Added the “Require customer to be logged in” setting to catalog pricing rules.
